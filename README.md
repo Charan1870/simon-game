@@ -37,3 +37,7 @@ simon-game/
 Charan Kandapu
 
 GitHub: https://github.com/Charan1870
+
+## 🌐 Live Demo
+
+https://charan1870.github.io/simon-game/
